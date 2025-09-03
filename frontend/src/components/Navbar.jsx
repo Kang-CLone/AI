@@ -17,7 +17,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
               <div className="absolute inset-0 bg-green-400/20 rounded-full blur-lg group-hover:bg-green-300/30 transition-all duration-300"></div>
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent group-hover:from-green-300 group-hover:to-green-200 transition-all duration-300">
-              AI Intel
+              AI Indonesia
             </span>
           </div>
 
@@ -27,7 +27,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-green-400/60 group-hover:text-green-400 transition-colors duration-200" />
               <Input
                 type="text"
-                placeholder="Search AI news, companies, topics..."
+                placeholder="Cari berita AI, perusahaan, topik..."
                 value={searchQuery}
                 onChange={(e) => onSearch(e.target.value)}
                 className="pl-10 bg-gray-900/50 border-green-500/20 text-white placeholder-gray-400 focus:border-green-400 focus:ring-green-400/20 transition-all duration-300 hover:bg-gray-900/70"
@@ -47,7 +47,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
               }`}
             >
               <Bookmark className="h-4 w-4 mr-2" />
-              Bookmarks
+              Bookmark
             </Button>
             <Button
               variant="ghost"
@@ -55,7 +55,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
               className="text-gray-300 hover:text-green-400 hover:bg-green-400/10 transition-all duration-300"
             >
               <Settings className="h-4 w-4 mr-2" />
-              Settings
+              Setelan
             </Button>
             <div className="h-6 w-px bg-green-500/20"></div>
             <div className="flex items-center space-x-2">
@@ -83,7 +83,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
                 <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-green-400/60" />
                 <Input
                   type="text"
-                  placeholder="Search AI news..."
+                  placeholder="Cari berita AI..."
                   value={searchQuery}
                   onChange={(e) => onSearch(e.target.value)}
                   className="pl-10 bg-gray-900/50 border-green-500/20 text-white placeholder-gray-400 focus:border-green-400"
@@ -97,7 +97,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
                   className="justify-start text-gray-300 hover:text-green-400 hover:bg-green-400/10"
                 >
                   <Bookmark className="h-4 w-4 mr-2" />
-                  Bookmarks
+                  Bookmark
                 </Button>
                 <Button
                   variant="ghost"
@@ -105,7 +105,7 @@ const Navbar = ({ onSearch, searchQuery, onToggleBookmarks, bookmarksOpen }) => 
                   className="justify-start text-gray-300 hover:text-green-400 hover:bg-green-400/10"
                 >
                   <Settings className="h-4 w-4 mr-2" />
-                  Settings
+                  Setelan
                 </Button>
               </div>
             </div>

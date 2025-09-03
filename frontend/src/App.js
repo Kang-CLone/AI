@@ -4,6 +4,7 @@ import './App.css';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import NewsCard from './components/NewsCard';
+import AIToolsSection from './components/AIToolsSection';
 import { aiNews, categories, trendingTopics, aiCompanies } from './data/mockData';
 import { Button } from './components/ui/button';
 import { Badge } from './components/ui/badge';
@@ -75,6 +76,9 @@ const App = () => {
       
       <HeroSection />
       
+      {/* AI Tools Section */}
+      <AIToolsSection />
+      
       {/* Main Content Area */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
@@ -86,7 +90,7 @@ const App = () => {
               <div className="flex items-center space-x-2">
                 <Filter className="h-5 w-5 text-green-400" />
                 <h2 className="text-2xl font-bold text-white">
-                  {showBookmarks ? 'Bookmarked News' : 'Latest AI News'}
+                  {showBookmarks ? 'Berita Tersimpan' : 'Berita AI Terbaru'}
                 </h2>
                 {filteredNews.length > 0 && (
                   <Badge variant="outline" className="bg-green-400/10 text-green-400 border-green-500/20">
@@ -102,8 +106,8 @@ const App = () => {
                   onChange={(e) => setSortBy(e.target.value)}
                   className="bg-gray-900 border border-green-500/20 text-white rounded-lg px-3 py-2 text-sm focus:border-green-400 focus:outline-none transition-colors duration-200"
                 >
-                  <option value="latest">Latest First</option>
-                  <option value="trending">Trending First</option>
+                  <option value="latest">Terbaru</option>
+                  <option value="trending">Trending</option>
                 </select>
               </div>
             </div>
@@ -152,11 +156,11 @@ const App = () => {
             ) : (
               <div className="text-center py-12">
                 <div className="bg-gray-900/50 rounded-2xl p-8 border border-green-500/20">
-                  <h3 className="text-xl font-semibold text-white mb-2">No articles found</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">Tidak ada artikel ditemukan</h3>
                   <p className="text-gray-400 mb-4">
                     {showBookmarks 
-                      ? "You haven't bookmarked any articles yet." 
-                      : "Try adjusting your search or filter criteria."}
+                      ? "Anda belum menyimpan artikel apapun." 
+                      : "Coba sesuaikan pencarian atau kriteria filter."}
                   </p>
                   {(searchQuery || selectedCategory !== 'all' || showBookmarks) && (
                     <Button
@@ -167,7 +171,7 @@ const App = () => {
                       }}
                       className="bg-green-400 text-black hover:bg-green-300 transition-colors duration-300"
                     >
-                      Clear Filters
+                      Hapus Filter
                     </Button>
                   )}
                 </div>
@@ -181,7 +185,7 @@ const App = () => {
             <div className="bg-gradient-to-br from-gray-900/80 to-gray-800/50 backdrop-blur-xl border border-green-500/20 rounded-2xl p-6">
               <div className="flex items-center space-x-2 mb-4">
                 <TrendingUp className="h-5 w-5 text-green-400" />
-                <h3 className="text-lg font-semibold text-white">Trending Topics</h3>
+                <h3 className="text-lg font-semibold text-white">Topik Trending</h3>
               </div>
               <div className="space-y-3">
                 {trendingTopics.map((topic, index) => (
@@ -193,7 +197,7 @@ const App = () => {
                       <p className="text-white font-medium group-hover:text-green-400 transition-colors duration-200">
                         #{topic.topic}
                       </p>
-                      <p className="text-sm text-gray-400">{topic.count} mentions</p>
+                      <p className="text-sm text-gray-400">{topic.count} sebutan</p>
                     </div>
                     <Badge variant="outline" className="bg-green-400/10 text-green-400 border-green-500/20">
                       {topic.change}
@@ -207,7 +211,7 @@ const App = () => {
             <div className="bg-gradient-to-br from-gray-900/80 to-gray-800/50 backdrop-blur-xl border border-green-500/20 rounded-2xl p-6">
               <div className="flex items-center space-x-2 mb-4">
                 <Building2 className="h-5 w-5 text-green-400" />
-                <h3 className="text-lg font-semibold text-white">AI Companies</h3>
+                <h3 className="text-lg font-semibold text-white">Perusahaan AI</h3>
               </div>
               <div className="space-y-3">
                 {aiCompanies.map((company, index) => (

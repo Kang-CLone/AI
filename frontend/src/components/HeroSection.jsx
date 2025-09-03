@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { TrendingUp, Zap, Brain, Cpu } from 'lucide-react';
+import { TrendingUp, Zap, Brain, Cpu, User } from 'lucide-react';
 
 const HeroSection = () => {
   const [currentTech, setCurrentTech] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
 
-  const techKeywords = ['GPT-5', 'Quantum AI', 'Neural Networks', 'AGI', 'Robotics', 'Computer Vision'];
+  const techKeywords = ['GPT-5', 'Quantum AI', 'Video AI', 'Voice Cloning', 'Robotika', 'Computer Vision'];
 
   useEffect(() => {
     setIsVisible(true);
@@ -44,18 +44,18 @@ const HeroSection = () => {
           {/* Main Heading */}
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
             <span className="bg-gradient-to-r from-white via-green-200 to-green-400 bg-clip-text text-transparent">
-              Real-Time
+              AI Indonesia
             </span>
             <br />
             <span className="bg-gradient-to-r from-green-400 via-green-300 to-green-200 bg-clip-text text-transparent">
-              AI Intelligence
+              Real-Time
             </span>
           </h1>
 
           {/* Dynamic Subtitle */}
           <div className="h-16 mb-8 flex items-center justify-center">
             <p className="text-xl md:text-2xl text-gray-300">
-              Latest updates on{' '}
+              Update terbaru tentang{' '}
               <span className="relative inline-block">
                 <span className={`absolute inset-0 bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent font-semibold transform transition-all duration-500 ${
                   isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'
@@ -67,11 +67,24 @@ const HeroSection = () => {
           </div>
 
           {/* Description */}
-          <p className={`text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
+          <p className={`text-lg md:text-xl text-gray-400 mb-8 max-w-2xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}>
-            Stay ahead with instant updates on AI breakthroughs, model releases, research papers, and industry developments from leading companies worldwide.
+            Tetap terdepan dengan update instan tentang terobosan AI, rilis model, research paper, dan perkembangan industri dari perusahaan terkemuka dunia.
           </p>
+
+          {/* Owner Info */}
+          <div className={`mb-12 transform transition-all duration-1000 delay-400 ${
+            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+          }`}>
+            <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-gray-900/50 to-gray-800/30 backdrop-blur-xl border border-green-500/20 rounded-full px-6 py-3 hover:border-green-400/40 transition-all duration-300">
+              <User className="h-4 w-4 text-green-400" />
+              <span className="text-gray-300">Dibuat oleh</span>
+              <span className="font-semibold bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent">
+                Kang Clone
+              </span>
+            </div>
+          </div>
 
           {/* Stats */}
           <div className={`grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 transform transition-all duration-1000 delay-500 ${
@@ -85,7 +98,7 @@ const HeroSection = () => {
                   </div>
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-2">500+</h3>
-                <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-300">Daily AI Updates</p>
+                <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-300">Update AI Harian</p>
               </div>
             </div>
             
@@ -96,8 +109,8 @@ const HeroSection = () => {
                     <Brain className="h-8 w-8 text-green-400" />
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-2">50+</h3>
-                <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-300">AI Companies Tracked</p>
+                <h3 className="text-2xl font-bold text-white mb-2">100+</h3>
+                <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-300">AI Tools & Model</p>
               </div>
             </div>
             
@@ -109,7 +122,7 @@ const HeroSection = () => {
                   </div>
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-2">Real-Time</h3>
-                <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-300">Live Updates</p>
+                <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-300">Update Langsung</p>
               </div>
             </div>
           </div>
@@ -119,7 +132,7 @@ const HeroSection = () => {
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}>
             <div className="inline-flex flex-col items-center space-y-2">
-              <span className="text-sm text-gray-500 uppercase tracking-wider">Scroll to explore</span>
+              <span className="text-sm text-gray-500 uppercase tracking-wider">Scroll untuk menjelajah</span>
               <div className="w-px h-8 bg-gradient-to-b from-green-400 to-transparent"></div>
             </div>
           </div>
