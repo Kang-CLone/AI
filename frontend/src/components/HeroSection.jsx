@@ -77,13 +77,18 @@ const HeroSection = () => {
           <div className={`mb-12 transform transition-all duration-1000 delay-400 ${
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}>
-            <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-gray-900/50 to-gray-800/30 backdrop-blur-xl border border-green-500/20 rounded-full px-6 py-3 hover:border-green-400/40 transition-all duration-300">
-              <User className="h-4 w-4 text-green-400" />
-              <span className="text-gray-300">Dibuat oleh</span>
-              <span className="font-semibold bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent">
+            <a 
+              href="https://www.instagram.com/bung_clonee?igsh=NDlyMXpmeXd5cnVt" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-flex items-center space-x-2 bg-gradient-to-r from-gray-900/50 to-gray-800/30 backdrop-blur-xl border border-green-500/20 rounded-full px-6 py-3 hover:border-green-400/40 hover:scale-105 transition-all duration-300 cursor-pointer group"
+            >
+              <User className="h-4 w-4 text-green-400 group-hover:text-green-300 transition-colors duration-300" />
+              <span className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">Dibuat oleh</span>
+              <span className="font-semibold bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent group-hover:from-green-300 group-hover:to-green-200 transition-all duration-300">
                 Kang Clone
               </span>
-            </div>
+            </a>
           </div>
 
           {/* Stats */}
